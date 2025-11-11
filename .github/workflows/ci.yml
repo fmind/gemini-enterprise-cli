@@ -1,0 +1,37 @@
+name: Continuous Integration (CI)
+on:
+  pull_request:
+    branches:
+      - '*'
+  push:
+    branches:
+      - main
+permissions:
+  contents: write
+concurrency:
+  cancel-in-progress: true
+  group: ${{ github.workflow }}-${{ github.ref }}
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: ./.github/actions/setup
+      - run: uv sync
+      - run: uv run just check-lock
+      - run: uv run just check-code
+      - run: uv run just check-type
+      - run: uv run just check-format
+      - run: uv run just check-coverage
+  dependabot:
+    needs: checks
+    runs-on: ubuntu-latest
+    if: ${{ github.actor == 'dependabot[bot]' }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: ./.github/actions/setup
+      - run: uv lock
+      - uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "chore(deps): update uv.lock"
+          file_pattern: "uv.lock"

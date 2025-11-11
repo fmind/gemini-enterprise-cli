@@ -1,0 +1,22 @@
+# https://git-scm.com/docs/gitignore
+
+# Cache
+.coverage*
+.ruff_cache/
+.pytest_cache/
+
+# Editor
+/.idea/
+/.vscode/
+
+# Folders
+/dist/
+/docs/
+
+# Environs
+.env
+/.venv/
+
+# Python
+*.py[cod]
+__pycache__/
