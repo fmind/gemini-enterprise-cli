@@ -2,8 +2,7 @@
     "context": {
         "fileName": [
             "AGENTS.md",
-            "README.md",
-            "TASKS.md"
+            "README.md"
         ]
     },
     "useWriteTodos": true

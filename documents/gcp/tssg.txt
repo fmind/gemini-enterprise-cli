@@ -1,0 +1,340 @@
+# [Google Cloud Services: Technical Support Services Guidelines](https://cloud.google.com/terms/tssg)
+
+For translations of these Technical Support Services Guidelines into other languages, please click on the appropriate link: [Bahasa Indonesia](https://services.google.com/fh/files/misc/id-cloud-technical-support-services-guidelines.pdf), [Deutsch](https://services.google.com/fh/files/misc/de-cloud-technical-support-services-guidelines.pdf), [Español (Latinoamérica)](https://services.google.com/fh/files/misc/es-419-cloud-technical-support-services-guidelines.pdf), [Français](https://services.google.com/fh/files/misc/fr-cloud-technical-support-services-guidelines.pdf), [Italiano](https://services.google.com/fh/files/misc/it-cloud-technical-support-services-guidelines.pdf), [Nederlands](https://services.google.com/fh/files/misc/nl-cloud-technical-support-services-guidelines.pdf), [Português](https://services.google.com/fh/files/misc/pt-br-cloud-technical-support-services-guidelines.pdf), [한국어](https://services.google.com/fh/files/misc/ko-cloud-technical-support-services-guidelines.pdf), [日本語](https://services.google.com/fh/files/misc/ja-cloud-technical-support-services-guidelines.pdf)
+
+These technical support services guidelines (“Guidelines”) are incorporated into the agreement under which Google has agreed to provide Google Cloud Platform and SecOps Services (as described at [https://cloud.google.com/terms/services](https://cloud.google.com/terms/services)) to Customer (the “Agreement”). Capitalized terms used but not defined in the Guidelines have the meaning given to them in the Agreement. Google does not provide Technical Support Services (“TSS”) for certain Google Cloud Platform Services and SecOps Services, and some Google Cloud Platform Services, SecOps Services and related products are subject to additional or different technical support terms as noted in the General Support Services Terms: Exceptions section.
+
+.text-block-module li { margin: 16px 0; }
+
+1. **Generally.** As part of Customer's purchase of Google Cloud Platform Services, Google will provide Basic (formerly Bronze) Support to Customer. Customer may order additional TSS for an additional fee.
+
+2. **Basic Support.** Customer will receive automatic Services upgrades and Maintenance updates, support for billing inquiries, and access to documentation, white papers, online best practices guides, and community forums.
+
+3. **Support Request Submission.**
+
+3.1. _First Line Support_. Customer will provide first-level support to Customer End Users. Google will provide second-level support to Customer’s Designated Contacts only.
+
+3.2. _Customer Efforts to Fix Errors_. Prior to making a request to Google, Customer will use reasonable efforts to fix any error, bug, malfunction or network connectivity defect without escalation to Google. Thereafter, Customer may submit a Request for TSS.
+
+3.3. _Characterization of Requests_. Customer designates P1-P4 priority upon submission of Requests. Google will review Customer's priority designation and may reclassify designations (a) that Google believes are incorrect or (b) where Customer fails to maintain continuous availability, as described in Section 3.4 (Procedures for Acknowledgement and Resolution of Requests) through the resolution of a Request. Any such determination made by Google is final and binding on Customer. Any reclassification by Google of the Priority designation pursuant to subsection (b) will be reversed once Customer resumes continuous availability with Google in accordance with Section 3.4 (Procedures for Acknowledgement and Resolution of Requests).
+
+3.4. _Procedures for Acknowledgement and Resolution of Requests_. When making a Request, Customer will provide all requested diagnostic information and assist Google Support Personnel as may be required to resolve a Request. Customer must provide up-to-date contact information (i.e., phone or email) to assist with data gathering, testing and applying resolutions. In the case of P1 Requests, Customer must maintain continuous availability until resolution of such Requests. Upon resolution of a Request, Customer may receive an optional survey to provide feedback to Google on the support Request experience.
+
+3.5. _Request Acknowledgement_. Google may respond to a Request by acknowledging receipt of the Request. Customer acknowledges and understands that Google may be unable to provide answers to, or resolve all Requests.
+
+3.6. _Feature Requests_. If Google deems a Request to be a Feature Request, Google will log such Request for consideration to add to a future update or release of the Services and will consider the matter closed. Google is under no obligation to respond to or resolve any Feature Request or to include any such Feature Request in any future update or release.
+
+3.7. _Building Applications_. Google has no obligation under these Guidelines to: (a) write, build or improve any software Applications, or write code to facilitate Applications; (b) configure the Services for Customer; or (c) design, build or review Customer infrastructure.
+
+3.8. _Pre-General Availability Offerings_. 
+
+_a. Pre-GA Offerings_. Google has no obligation to provide TSS for Pre-GA Offerings (as defined in the Service Specific Terms) or any offerings identified as “Preview,” “Alpha,” “Beta,” “Experimental,” or similar designation, but will consider Requests relating to Pre-GA Offerings or similar offerings on a case-by-case basis.
+
+_b. Pre-GA Support Offerings Terms_. Google may make available to Customer pre-general availability technical support services or features, in each case, that are identified as “Preview,” “Alpha,” “Beta,” “Experimental,” or similar designation in related documentation or materials or are not yet listed in these Guidelines (collectively, “Pre-GA Support Offerings”). While Pre-GA Support Offerings are not TSS, Customer’s use of Pre-GA Support Offerings is subject to the terms of these Guidelines, as amended by this Section (Pre-GA Support Offerings Terms) and, any additional terms provided to Customer in the Google Support Tool or order form or otherwise presented by Google (the “Additional Pre-GA Support Terms”). In the event of conflict between the terms of these Guidelines and the Additional Pre-GA Support Terms, the Additional Pre-GA Support Terms govern. 
+
+1\. Pre-GA Support Offerings may be changed, suspended, or discontinued at any time without prior notice to Customer.
+
+2\. At its option, Customer may provide feedback and suggestions about the Pre-GA Support Offerings to Google (“Pre-GA Support Feedback”). If Customer provides Pre-GA Support Feedback, then Google and its Affiliates may use that Pre-GA Support Feedback without restriction and without obligation to Customer, excluding any Pre-GA Support Feedback marked as Customer Confidential Information.
+
+3\. Target initial response times and language support as described in these Guidelines may be different or unavailable for Pre-GA Support Offerings.
+
+4. **Accessing Support.**
+
+4.1. _Setting Designated Contacts_. Customer-designated support admins may add Designated Contacts to its Account. Solely with respect to Silver, Gold, and Platinum TSS, if Customer wishes to change its Designated Contacts, it will notify Google via the Google Support Tool at least five Business Days prior to the change, as applicable.
+
+4.2. _Support Hours and Target Initial Response Times_. Google will process Requests during the Hours of Operation and in accordance with the applicable target initial response times for each support level, unless otherwise indicated in these Guidelines. Any Requests received outside of the Hours of Operation will be logged and processed during the next Business Day.
+
+4.3. _Compliance with Applicable Law._ Google will not provide TSS if prohibited from doing so by applicable law. 
+
+5. **Maintenance.** To ensure optimal performance of the Services, Google performs periodic Maintenance. In most cases, Maintenance will have limited or no negative impact on the availability and functionality of the Services. If Google expects planned Maintenance to negatively affect the availability or functionality of the Services, Google will use commercially reasonable efforts to provide at least seven days' advance notice of the Maintenance. In addition, Google may perform emergency unscheduled Maintenance at any time. If Google expects such emergency unscheduled Maintenance to negatively affect the availability or functionality of the Services, Google will use commercially reasonable efforts to provide advance notice of such Maintenance. Maintenance notices noted above will be provided via the Google Support Tool or via an email to the Notification Email Address.
+
+6. **Language Support.** All support provided by Google pursuant to these Guidelines will be provided in the English language except as provided at  [https://cloud.google.com/support/docs/language-working-hours](https://cloud.google.com/support/docs/language-working-hours).
+
+7\. **Technical Account Management (TAM).** As part of the Platinum, Enterprise and Premium Support offerings, Customer will receive access to Technical Account Management services to: (a) assist Customer in developing a strategy with respect to the Services, (b) provide best practice guidance on implementation and use of the Services, and (c) manage technical support escalations and coordinate with Google subject matter experts to address technical inquiries related to the Services.
+
+8\. **Professional Services.** In addition to the support and maintenance services described above, Google may provide limited advisory services to Customer under these Guidelines in accordance with an order form executed by Google and Customer and datasheets associated with the services. Additional fees may apply. Advisory services are recommendations only. Customer is responsible for the results achieved when determining whether to implement recommendations from Google. Google may deliver recommendations to Customer in the form of a working paper or report, which Customer may use, modify and reproduce for its internal business purposes. Google will not otherwise license any intellectual property to Customer as part of the advisory services provided under these Guidelines. Any other advisory, professional or implementation services will be subject to the terms of a separate agreement between Google and Customer.
+
+9\. **Collaborative Support.** In recognition that Customer may deploy and use Services that are offered in connection with or that rely upon a range of third party hardware and software components and computing platforms, resolving Requests may sometimes require input from third-party technology partners who have collaborated with Google to offer technologies that can be used in conjunction with the Services (such providers, "Collaborative Support Partners"). Google will, in its reasonable determination, identify to Customer any Requests that require the involvement of Collaborative Support Partner(s). Google may include Collaborative Support Partners in support communications with Customer or communicate with the Collaborative Support Partner on Customer’s behalf, subject to the following terms:
+
+9.1. Customer may only receive support from a Collaborative Support Partner if Customer has a valid support agreement in place with that Collaborative Support Partner. Neither these Guidelines nor the Agreement grant to Customer any right to receive support services from Collaborative Support Partners.
+
+9.2. Google will include Collaborative Support Partners in direct support communications with Customer, or communicate with the Collaborative Support Partner on Customer’s behalf, solely at Customer's direction and only after receiving Customer’s consent.
+
+9.3. When Customer consents to involve a Collaborative Support Partner in an ongoing support case:
+
+a. Customer consents to Google providing that Collaborative Support Partner with information Google reasonably deems relevant to the Request, including Customer's name, contact information, and a description of the Request;
+
+b. the Collaborative Support Partner acts as an independent contractor of the Customer, not Google; and
+
+c. the Collaborative Support Partner, not Google, is solely responsible for the processing and use of any information provided to that Collaborative Support Partner in the course of providing support services.
+
+10\. **Resold Customer.** A customer (a “Resold Customer”) of a Google-authorized unaffiliated Google Cloud Platform reseller (a “Reseller”) may purchase Google-supplied technical support services that are approved and enabled for resale through the Reseller (“Resold TSS”), provided that:
+
+10.1. the prices and fees for Resold TSS, and the terms applicable to Resold Customer’s use of Resold TSS, are agreed as between Resold Customer and the Reseller;
+
+10.2. any payment for Resold TSS is made directly to Reseller under Resold Customer’s applicable agreement with the Reseller; and
+
+10.3. Google will not provide Resold Customer any billing inquiry support on the Services.
+
+11\. **Chrome Support**. If Customer purchases Enhanced or Premium Support then Google Support Personnel will also respond to Requests related to Chrome installation, Chrome Core Functionality, Chrome’s security and administrative policies, and Chrome’s interoperability with Services on Supported Platforms as set forth in these Guidelines. Google may choose not to respond to Requests for other Chrome related technical issues, such as but not limited to, rendering problems for specific web pages, technical issues related to the underlying operating system, device driver or printer problems. If Google makes a code change to Chrome to resolve a technical issue, that code change will be released in an upcoming release and will not be ported back to an earlier version of Chrome.
+
+12\. **Exceptions**. Regardless of any other statement in the Agreement or these Guidelines, Google does not offer TSS for Looker Studio (except for Looker Studio Pro), Mandiant Managed Services, Mandiant Consulting Services, Expertise on Demand, SecOps Training Services, and Security Customer Success Services.
+
+Google will provide Comprehensive Support for Looker (Google Cloud core) and Google Threat Intelligence as described at [https://cloud.google.com/terms/tssg/comprehensive](https://cloud.google.com/terms/tssg/comprehensive).
+
+For the following Google Cloud Platform and SecOps Services, Google offers technical support under separate terms set forth at the corresponding URL:
+
+<table class="cloud-table"><tbody><tr><td><b>Service</b></td><td><b>Technical Support Terms</b></td></tr><tr><td>Cloud Identity</td><td><a href="https://cloud.google.com/terms/identity/tssg" class="cws-link" track-name="https//cloudgooglecom/terms/identity/tssg" track-type="inline link" track-metadata-eventdetail="cloud.google.com/terms/identity/tssg">https://cloud.google.com/terms/identity/tssg</a></td></tr><tr><td>Apigee Edge **</td><td><a href="https://cloud.google.com/terms/apigee-support" class="cws-link" track-name="https//cloudgooglecom/terms/apigee-support" track-type="inline link" track-metadata-eventdetail="cloud.google.com/terms/apigee-support">https://cloud.google.com/terms/apigee-support</a> (“Apigee Edge TSSG”)</td></tr><tr><td>VirusTotal</td><td><a href="https://www.virustotal.com/gui/contact-us/technical-support" class="cws-link" track-name="wwwvirustotalcom/gui/contact-us/technical-support" track-type="inline link" track-metadata-eventdetail="www.virustotal.com/gui/contact-us/technical-support">https://www.virustotal.com/gui/contact-us/technical-support</a></td></tr></tbody></table>
+
+More
+
+For the following Google Cloud Platform Services and related products, Google offers TSS under these Guidelines except as provided at the corresponding URL:
+
+<table class="cloud-table"><tbody><tr><td><b>Service/Product</b></td><td><b>Technical Support Terms</b></td></tr><tr><td>Looker (original)</td><td><a href="https://cloud.google.com/terms/tssg/looker" class="cws-link" track-name="https//cloudgooglecom/terms/tssg/looker" track-type="inline link" track-metadata-eventdetail="cloud.google.com/terms/tssg/looker">https://cloud.google.com/terms/tssg/looker</a></td></tr><tr><td>Firebase</td><td><a href="https://cloud.google.com/terms/tssg/firebase" class="cws-link" track-name="https//cloudgooglecom/terms/tssg/firebase" track-type="inline link" track-metadata-eventdetail="cloud.google.com/terms/tssg/firebase">https://cloud.google.com/terms/tssg/firebase</a></td></tr><tr><td>Apigee, Apigee Edge**</td><td><a href="https://cloud.google.com/terms/apigee-support-services-guide" class="cws-link" track-name="https//cloudgooglecom/terms/apigee-support-services-guide" track-type="inline link" track-metadata-eventdetail="cloud.google.com/terms/apigee-support-services-guide">https://cloud.google.com/terms/apigee-support-services-guide</a> (“Apigee Support Services Guide”)</td></tr><tr><td>Google Cloud Backup and DR</td><td><a href="https://cloud.google.com/terms/gcbdr-services-guide" class="cws-link" track-name="https//cloudgooglecom/terms/gcbdr-services-guide" track-type="inline link" track-metadata-eventdetail="cloud.google.com/terms/gcbdr-services-guide">https://cloud.google.com/terms/gcbdr-services-guide</a></td></tr></tbody></table>
+
+More
+
+\*\*TSS for legacy Apigee Edge customers who have not yet renewed Apigee Edge to have their support provided by these TSS (as modified by the Apigee Support Services Guide) will be provided under the Apigee Edge TSSG. All other Apigee Edge customers will have TSS provided under these TSS (as modified by the Apigee Support Services Guide).
+
+13. **Additional Definitions.**
+
+13.1. _"Application"_ has the meaning given in the Agreement or, if not such meaning is given, has the meaning given to “Customer Application” in the Agreement.
+
+13.2. _"Business Day"_ means any day during the Hours of Operation.
+
+13.3. _"Chrome"_ means the Chrome web browser as released by Google for Supported Platforms and available for download at the URL [https://www.google.com/chrome/](https://www.google.com/chrome/) or the installer provided at the URL [https://chromeenterprise.google/browser/](https://chromeenterprise.google/browser/) or at another URL that Google may provide.
+
+13.4. _"Chrome Core Functionality"_ means the features and functionality in the latest released Chrome browser version, excluding Google Chrome extensions, and Google Play.
+
+13.5. _"Customer End User"_ has the meaning given in the Agreement or, if no such meaning is given, has the meaning given to “End Users” in the Agreement.
+
+13.6. "_Designated Contacts"_ means administrators or technical employees designated by Customer or Reseller (if Customer is accessing TSS as a customer of a Reseller) who are allowed to contact Google for technical support.
+
+13.7. _"Feature Request"_ means a Request by a Designated Contact to incorporate a new feature or enhance an existing feature of the Services that is currently not available as part of the existing Services.
+
+13.8. _"Google Support Personnel"_ means the Google representatives responsible for handling Requests.
+
+13.9. _"Google Support Tool"_ means the Admin Console or a support tool located at a URL (as may be updated from time to time) provided by Google.
+
+13.10. _"Hours of Operation"_ means 17:00 on Sunday to 17:00 on Friday Pacific Time Zone, except for holidays in local time for each region documented in the Google Support Tool.
+
+13.11. _"Maintenance"_ means maintenance work that is performed on hardware or software delivering the Services.
+
+13.12. _"Notification Email Address"_ has the meaning given in the Cloud Data Processing Addendum.
+
+13.13. _"P0"_ means impact to operating environments that have been provisioned to support Mission Critical Services.
+
+13.14. _"P1"_ means Critical Impact – Service Unusable in Production.
+
+13.15. _"P2"_ means High Impact – Service Use Severely Impaired.
+
+13.16. _"P3"_ means Medium Impact – Service Use Partially Impaired.
+
+13.17. "P4" means Low Impact – Service Fully Usable.
+
+13.18. _"Priority"_ means P0, P1, P2, P3 or P4 depending on the level of impact a Request is having on Customer's operations and is used to establish initial target response times.
+
+13.19. _"Request"_ means a request from a Designated Contact to Google Support Personnel for technical support to resolve a question or problem report regarding the Services, Chrome, or Chrome Core Functionality, as applicable.
+
+13.20. _"Reseller"_ has the meaning given to it in Section 11 (Resold Customer) in the General Support Service Terms of these Guidelines.
+
+13.21. _"Support Role"_ means the level of support available to a Designated Contact under Role-Based Support, as defined by one of two tiers (Development or Production) and as designated by Customer in accordance with Section 1 (Support Roles) of the Role-Based Support terms.
+
+13.22. _"Supported Platform"_ means an operating system and version listed at [https://support.google.com/a/bin/answer.py?answer=2763059](https://support.google.com/a/bin/answer.py?answer=2763059) for which Chrome is released by Google. Google may choose not to respond to issues with preview versions of Chrome (also known as beta, dev, and canary) or preview features. Chrome OS is not a Supported Platform under these Guidelines; dedicated Google technical support and hardware service for Chrome OS is available under a separate agreement. Chrome Frame is a separate product not covered under these Guidelines.
+
+13.23. _"Value Add Services"_ means additional TSS available to Customer for an additional fee.
+
+1. **Standard Support.** Standard Support includes unlimited Designated Contacts.
+
+2. **Target Initial Response Times for Standard Support.**
+
+| **Priority** | **Target Initial Response Times during the Hours of Operation** |
+| --- | --- |
+| **P1** | **N/A** |
+| **P2** | **4 hours** |
+| **P3** | **8 hours** |
+| **P4** | **8 hours** |
+
+More
+
+3. **Enrollment and Unenrollment of Standard Support.**
+
+3.1 Standard Support requires a minimum commitment through the end of each calendar month.
+
+3.2 Customer may unenroll from Standard Support through the Google Support Tool, in which case Basic Support will apply after the end of the calendar month. If Customer upgrades from Standard Support, the applicable Fees for the new support level will be calculated from the date of such upgrade.
+
+In this Section (Enhanced Support and Partner-led Enhanced Support), for Partner-led Enhanced Support, each reference to 'Customer' means 'Partner' or 'Reseller' (as applicable).
+
+1. **Enhanced Support.**
+
+1.1. Enhanced Support includes unlimited Designated Contacts.
+
+1.2. _Value Add Services_. Customer may purchase the following Value Add Services for an additional fee. Customer must maintain a concurrent subscription to Enhanced Support during the applicable order term for each Value Add Service:
+
+1.2.1. _Technical Account Advisor Service (TAAS)_. Customer will receive access to a Technical Account Advisor. TAAS includes: (a) guided support onboarding, (b) guidance on best practices for case handling, (c) management of technical support escalations, (d) reviews of operational and case metrics, and (e) recommendations for training and optimization of the Services.
+
+1.2.2. _Assured Support for Enhanced Support_. Google will provide TSS for Assured Workloads (“Assured Support”) in accordance with the Customer-selected Admin Console controls. All Requests for Assured Support by Customer must be submitted via the “create case” option from within the Google Support Tool and include the project name (ID) in the project field, which corresponds to an Assured Workloads project. Google will provide Assured Support in (a) English, (b) Hebrew for Assured Workloads in the Israel-only region, and (c) Japanese for Assured Workloads in the Japan-only region only. Such regions are described in the applicable documentation for Assured Workloads.
+
+1.2.3. _Planned Event Support (PES)_. If Customer wishes to purchase PES for an event, it must do so no less than 30 days before that event to ensure proper planning. Each event is limited to a maximum of five calendar days. During each event, regardless of Section 2 (Target Initial Response Times for Enhanced Support) below, Google will respond to P1 Requests that are related to the event with a target initial response time of 15 minutes. Customer can purchase PES for up to three events per calendar year.
+
+1.2.4. _Data Boundary by Partners Support for Enhanced Support._ If (i) Customer is using Data Boundary by Partners; and (ii) Customer has purchased Enhanced Support, then Google will provide TSS for the In-scope Google Cloud Controls defined at [https://cloud.google.com/terms/in-scope-sovereign-cloud](https://cloud.google.com/terms/in-scope-sovereign-cloud) (“Data Boundary by Partners Support”) in accordance with the Customer-selected security controls in the Admin Console. All Requests for Data Boundary by Partners Support must be submitted via the “create case” option from within the Google Support Tool and include the Project name (ID) in the Project field, which corresponds to a Data Boundary by Partners Project with the relevant Data Boundary Partner. Google will provide Data Boundary by Partners Support in the English language only.
+
+1.2.5. _Live Event Support for CDN for Enhanced Support_. If Customer plans to host a live event using a Google Cloud Platform CDN Service (“Live Event”), and Customer wishes to purchase Live Event Support for such event, it must do so no less than 30 days before that Live Event to ensure proper planning. Prior to each Live Event, Google and Customer will agree and document a plan that includes requirements gathering, architecture review, data thresholds, and identification of Customer’s and Google’s designated points of contact. During the Live Event, Google will provide Customer with access to a video conference bridge with Google Support Personnel. Each Live Event is limited to 5 hrs. During each Live Event, Google will create P1 support cases on behalf of Customer in lieu of Customer submitting a Request. Regardless of Section 2 (Target Initial Response Times for Enhanced Support) below, Google will respond to such support cases with a target initial response time of 5 minutes after case creation. There is no limit on the number of Live Events that Customer may purchase per calendar year. Google Support Personnel will provide support in the English language only.
+
+1.2.6. _Monitoring as a Service (MaaS) for Enhanced Support_. If Customer wishes to purchase MaaS it must do so no less than 30 days prior to the start of the requested monitoring period. Prior to the monitoring period, Google and Customer will agree and document selected criteria for proactive alerting. Google will provide proactive monitoring of the agreed upon alerting thresholds of the Customer’s applicable Service deployment. Google will automatically create P1 support cases based on the agreed upon alerting thresholds in lieu of Customer submitting a Request. Regardless of Section 2 (Target Initial Response Times for Enhanced Support) below, Google will respond to such support cases with a target initial response time of 5 minutes after case creation. Google Support Personnel will provide support in the English language only.
+
+2. **Partner-led Enhanced Support.**
+
+2.1. Partner-led Enhanced Support includes unlimited Designated Contacts.
+
+2.2. _Value Add Services_. Customers may purchase the following Value Add Services for an additional fee. Customers must maintain a concurrent subscription to Partner-led Enhanced Support during the applicable order term for each Value Add Service:
+
+2.2.1 _Partner Operations Management Service (POMs)_. Partner Operations Management Service (POMS) is available as a Value Add Service with Partner-led Enhanced Support. POMs includes: (a) assistance in developing a cloud strategy with respect to the Services, (b) best practices guidance on implementing and executing the strategy in collaboration with Google Cloud Support, and (c) management of technical support escalations and coordination with Google subject matter experts to address technical inquiries related to the Services. Additional access to Partner Operations Management Service may be purchased, subject to additional fees and terms. Any additional access or continued access to Partner Operations Management Service requires that Customer maintain a concurrent subscription to Partner-led Enhanced Support, as applicable.
+
+3\. **Target Initial Response Times for Enhanced Support.**
+
+| **Priority** | **Target Initial Response Times** |
+| --- | --- |
+| **P1** | **1 hour** |
+| **P2** | **4 hours** |
+| **P3** | **8 hours\*** |
+| **P4** | **8 hours\*** |
+
+More
+
+\*during the Hours of Operation
+
+4\. **Enrollment and Unenrollment of Enhanced Support and Partner-led Enhanced Support.**
+
+4.1. Enhanced Support and Partner-led Enhanced Support each require a minimum commitment as described in the applicable Order Form.
+
+4.2. Customer may unenroll from Enhanced Support or Partner-led Enhanced Support by notifying Google in writing or through the Google Support Tool, as applicable, in which case Basic Support will apply after the end of the applicable commitment period. If Customer enrolls in another support level other than Basic Support, the applicable Fees for the new support level will be calculated from the date of such new enrollment.
+
+In this Section (Premium Support, Partner-led Premium Support and Tech Partner Premium Support), for Partner-led Premium Support, each reference to 'Customer' means 'Partner' or ‘Reseller’ (as applicable).
+
+1. **Premium Support.**
+
+1.1. Premium Support includes unlimited Designated Contacts.
+
+1.2. Premium Support includes support from Google's Technical Account Management, as described in Section 7 of the General Support Services Terms (Technical Account Management).
+
+1.3. _Value Add Services_. Customer may purchase the following Value Add Services for Premium Support for an additional fee. Customer must maintain a concurrent subscription to Premium Support during the applicable order term for each Value Add Service:
+
+1.3.1. _Assured Support for Premium Support_. Google will provide TSS for Assured Workloads (“Assured Support”) in accordance with the Customer-selected Admin Console controls. All Requests for Assured Support by Customer must be submitted via the “create case” option from within the Google Support Tool and include the project name (ID) in the project field, which corresponds to an Assured Workloads project. Google will provide Assured Support in (a) English, (b) Hebrew for Assured Workloads in the Israel-only region and (c) Japanese for Assured Workloads in the Japan-only-region only. Such regions are described in the applicable documentation for Assured Workloads.
+
+1.3.2. _Mission Critical Services (MCS)_. Google will provide a target initial response time of 5 minutes for P0 cases for operating environments that have been provisioned to support MCS, as noted in the table in Section 3 (Target Initial Response Times for Premium Support and Partner-led Premium Support). Google will provide TSS for MCS in the English language only.
+
+1.3.3. _Data Boundary by Partners Support for Premium Support._ If (i) Customer is using Data Boundary by Partners; and (ii) Customer has purchased Premium Support, then Google will provide TSS for the In-scope Google Cloud Controls defined at [https://cloud.google.com/terms/in-scope-sovereign-cloud](https://cloud.google.com/terms/in-scope-sovereign-cloud) (“Data Boundary by Partners Support”) in accordance with the Customer-selected security controls in the Admin Console. All Requests for Data Boundary by Partners Support by Customer must be submitted via the “create case” option from within the Google Support Tool and include the Project name (ID) in the Project field, which corresponds to a Data Boundary by Partners Project with the relevant Data Boundary Partner. Google will provide Data Boundary by Partners Support in the English language only.
+
+1.3.4. _Live Event Support for CDN for Premium Support_. If Customer plans to host a live event using a Google Cloud Platform CDN Service (“Live Event”), and Customer wishes to purchase Live Event Support for such event, it must do so no less than 30 days before that Live Event to ensure proper planning. Prior to each Live Event, Google and Customer will agree and document a plan that includes requirements gathering, architecture review, data thresholds, and identification of Customer’s and Google’s designated points of contact. During the Live Event, Google will provide Customer with access to a video conference bridge with Google Support Personnel. Each Live Event is limited to 5 hrs. During each Live Event, Google will create P1 support cases on behalf of Customer in lieu of Customer submitting a Request. Regardless of Section 3 (Target Initial Response Times for Premium Support, Partner-led Premium Support and Tech Partner Premium Support) below, Google will respond to such support cases with a target initial response time of 5 minutes after case creation. There is no limit on the number of Live Events that Customer may purchase per calendar year. Google Support Personnel will provide support in the English language only.
+
+1.3.5. _Monitoring as a Service (MaaS) for Premium Support_. If Customer wishes to purchase MaaS it must do so no less than 30 days prior to the start of the requested monitoring period. Prior to the monitoring period, Google and Customer will agree and document selected criteria for proactive alerting. Google will provide proactive monitoring of the agreed upon alerting thresholds of the Customer’s applicable Service deployment. Google will automatically create P1 support cases based on the agreed upon alerting thresholds in lieu of Customer submitting a Request. Regardless of Section 3 (Target Initial Response Times for Premium Support, Partner-led Premium Support and Tech Partner Premium Support) below, Google will respond to such support cases with a target initial response time of 5 minutes after case creation. Google Support Personnel will provide support in the English language only.
+
+2. **Partner-led Premium Support **and Tech Partner Premium Support**.**
+
+2.1. Partner-led Premium Support and Tech Partner Premium Support includes unlimited Designated Contacts.
+
+2.2. _Partner Operations Management _Service_ (POMs)_. As part of the Partner-led Premium Support and Tech Partner Premium Support offerings, Customer will receive access to the Partner Operations Management Service (POMS). POMs includes: (a) assistance in developing a cloud strategy with respect to the Services, (b) best practices guidance on implementing and executing the strategy in collaboration with Google Cloud Support, and (c) management of technical support escalations and coordination with Google subject matter experts to address technical inquiries related to the Services. Additional access to Partner Operations Management Service may be purchased, subject to additional fees and terms. Any additional access or continued access to Partner Operations Management Service requires that Customer maintain a concurrent subscription to Partner-led Premium Support or Tech Partner Premium Support, as applicable.
+
+3. **Target Initial Response Times for Premium Support, Partner-led Premium Support **and Tech Partner Premium Support**.**
+
+| **Priority** | **Target Initial Response Times** |
+| --- | --- |
+| **P0** | **5 minutes (Premium Support with MCS only)** |
+| **P1** | **15 minutes** |
+| **P2** | **2 hours** |
+| **P3** | **4 hours\*** |
+| **P4** | **8 hours\*** |
+
+More
+
+\*during the Hours of Operation
+
+4. **On-Site Support for Premium Support.** 
+
+Google may, at its discretion and with Customer's approval, send Google Support Personnel on-site in response to an issue that cannot be resolved remotely. Google Support Personnel performing support at Customer's facilities will comply with Customer's reasonable onsite policies and procedures made known to Google in writing in advance.
+
+5. **Enrollment and Unenrollment of Premium Support, Partner-led Premium Support **and Tech Partner Premium Support**.**
+
+5.1. Premium Support, Partner-led Premium Support and Tech Partner Premium Support each require a minimum 1-year Fee commitment from the date on which Customer enrolls.
+
+5.2. Customer may unenroll from Premium Support, Partner-led Premium Support or Tech Partner Premium Support at any time by notifying Google in writing and any such unenrollment will take effect, and applicable Fees for Customer's downgraded support level will be calculated at the downgraded amount, from the later of (a) the date of such unenrollment, and (b) the Business Day following the 1-year anniversary of Customer's enrollment in Premium Support, Partner-led Premium Support, or Tech Partner Premium Support. Unenrollment from Premium Support automatically unenrolls all Value Add Services.
+
+5.3. Sections 5.1 and 5.2 above will not apply if Customer is an existing Platinum or Enterprise Support customer. Instead, the minimum term of Customer's current Platinum or Enterprise Support Order Form will govern its use of Premium Support, Partner-led Premium Support, or Tech Partner Premium Support until the expiration of such Order Form.
+
+1. **Silver.** The Silver support level includes all the items in Basic Support plus the ability to submit support Requests for questions about Services functionality, best practice guidance on how to architect with the Services, and Services errors reports, as well as up to two Designated Contacts.
+
+2. **Gold.** The Gold support level includes all the items in the Silver level plus consultation on application development, and specific guidance on how to architect with the Services for Customer's proposed use case, as well as up to five Designated Contacts.
+
+3. **Platinum.** The Platinum support level includes all the items in the Gold level plus Unlimited Designated Contacts and access to Google’s Technical Account Management team as described in the General Support Service Terms Section 7 (Technical Account Management).
+
+4. **Target Initial Response Times for Silver, Gold and Platinum Support.**
+
+| **Priority** | **Target Initial Response Times** |
+| --- | --- |
+|  | **Silver** | **Gold** | **Platinum** |
+| **P1** | **4 hours\*** | **1 hours** | **15 minutes** |
+| **P2** | **8 hours\*** | **4 hours\*** | **4 hours\*** |
+| **P3** | **8 hours\*** | **8 hours\*** | **8 hours\*** |
+| **P4** | **8 hours\*** | **8 hours\*** | **8 hours\*** |
+
+More
+
+\*during the Hours of Operation
+
+5. **Priority Designations.** Notwithstanding Section 3.3 (Characterization of Requests) of the General Support Services Terms of these Guidelines, Google will inform Customer of any change of Customer’s Priority designation in its response to the support Request. Customer may appeal any such reclassification to Google's Support management for review through any available support channel.
+
+1. **Support Roles.** Google will provide Customer with technical support through its Designated Contacts, according to their designated Support Role as follows:
+
+1.1. _Development_. The Development Support Role includes all the items in Basic Support plus the ability to submit Requests related to Services functionality, best practices guidance on how to architect with the Services, and Services errors reports.
+
+1.2. _Production_. The Production Support Role includes all the items in the Development Support Role plus limited guidance on how to architect with the Services for Customer's proposed use case.
+
+2. **Target Initial Response Times for Role-Based Support.**
+
+| **Priority** | **Target Initial Response Times** |
+| --- | --- |
+|  | **Development** | **Production** |
+| **P1** | **N/A** | **1 hour** |
+| **P2** | **4 hours\*** | **4 hours\*** |
+| **P3** | **8 hours\*** | **8 hours\*** |
+| **P4** | **8 hours\*** | **8 hours\*** |
+
+More
+
+\*during the Hours of Operation
+
+3. **Upgrading/Downgrading Support Roles in Role-Based Support.** All Support Roles require a minimum 30-day Fee commitment.
+
+3.1. _Upgrades_. Customer may designate or upgrade a Support Role for a Designated Contact at any time. When Customer designates or upgrades any Support Role for a Designated Contact, any applicable Fees will be pro-rated in that month, and will automatically renew at the beginning of the following month. Customer may upgrade a Support Role for a Designated Contact at any time. Any applicable Fees for such upgraded Support Role will be calculated at the upgraded rate beginning on the day that the upgrade is processed.
+
+3.2. _Downgrades_. Customer may downgrade or remove a Support Role for a Designated Contact at any time. Such downgrade or removal will take effect, and any applicable Fees for such downgraded or removed Support Role will be calculated at the downgraded amount, from the later of (a) the date of such downgrade or removal, and (b) 30 days after the Support Role for the Designated Contact was last changed, and the applicable Fees will automatically renew at the beginning of the month following such downgrade or removal.
+
+1. **Enterprise Support.**
+
+1.1. The Enterprise Support offering includes unlimited Designated Contacts, each with Customer's chosen Support Role. The "Business Critical" level of support is only available to Customers who have enrolled in Enterprise Support.
+
+1.2. If enrolled in the Enterprise Support program, Customer may assign the "Business Critical" role to each of its unlimited Designated Contacts.
+
+2. **Target Initial Response Times for Enterprise Support.**
+
+| **Priority** | **Target Initial Response Times during the Hours of Operation** |
+| --- | --- |
+| **P1** | **15 minutes 24x7** |
+| **P2** | **4 hours 24x7** |
+| **P3** | **8 hours** |
+| **P4** | **8 hours** |
+
+More
+
+3\. The Enterprise Support offering includes support from Google's Technical Account Management, as described in Section 7 of the General Support Services Terms (Technical Account Management).
+
+4. **On-Site Support.** Google may, at its discretion and with Customer's approval, send Google Support Personnel on-site in response to an issue that cannot be resolved remotely. Google Support Personnel performing support at Customer's facilities will comply with Customer's reasonable onsite policies and procedures made known to Google in writing in advance.
+
+5. **Enrollment and Unenrollment.**
+
+5.1. The Enterprise Support program requires a minimum 1-year Fee commitment from the date on which Customer enrolls.
+
+5.2. Customer may unenroll from the Enterprise Support program at any time by notifying Google in writing and any such unenrollment will take effect, and applicable Fees for Customer's downgraded Support Role(s) will be calculated at the downgraded amount, from the later of (a) the date of such unenrollment, and (b) the Business Day following the 1-year anniversary of Customer's enrollment in Enterprise Support.
+
+5.3. Sections 5.1 and 5.2 above will not apply if Customer is an existing Platinum Support customer. Instead of Customer's current Platinum Support Order Form will govern its use of Enterprise Support until the expiration of such Order Form.

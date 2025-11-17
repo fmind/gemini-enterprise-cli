@@ -1,1 +1,1 @@
-"""Initialize the package."""
+"""Gemini Enterprise CLI package."""
