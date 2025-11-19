@@ -30,6 +30,30 @@ This repository aims to build a Command Line Interface (CLI) to interact with [G
 > - Google Drive
 > - Google Calendar
 
+## Setup
+
+To use this CLI, you need to set up Gemini Enterprise in your Google Cloud project.
+Please follow the [official documentation](https://docs.cloud.google.com/gemini/enterprise/docs/quickstart-gemini-enterprise) for detailed instructions.
+
+Here is a quick summary of the steps:
+
+1. **Prerequisites**:
+   - A Google Cloud project with billing enabled.
+   - Enable the following APIs: Vertex AI, Gemini Enterprise (Discovery Engine), Cloud Storage, IAM.
+   - Ensure you have the **Discovery Engine Admin** role.
+
+2. **Create a Gemini Enterprise App**:
+   - Go to the [Gemini Enterprise](https://console.cloud.google.com/gemini-enterprise/) page in the Google Cloud Console.
+   - Click **Create app** and select **Gemini Enterprise**.
+   - Fill in the app name and company name.
+   - Select **a location** (e.g., global).
+
+3. **Create a Data Store (e.g., Cloud Storage)**:
+   - Create a new data store and select **Cloud Storage** as the source.
+   - Choose **Unstructured documents**.
+   - Use the sample data path: `gs://cloud-samples-data/gen-app-builder/search/cymbal-bank-employee` (or your own data).
+   - Link the data store to your app.
+
 ## Installation
 
 To set up the project, ensure you have `uv` installed. Then, run the following commands:
