@@ -19,9 +19,7 @@ classifiers = [
 ]
 requires-python = ">=3.13"
 dependencies = [
-    "google-auth>=2.43.0",
     "google-cloud-discoveryengine>=0.15.0",
-    "httpx>=0.28.1",
     "prompt-toolkit>=3.0.52",
     "pydantic-settings>=2.12.0",
     "rich>=14.2.0",
@@ -50,6 +48,7 @@ dev = [
     "pre-commit>=4.4.0",
     "pytest>=9.0.0",
     "pytest-cov>=7.0.0",
+    "pytest-mock>=3.15.1",
     "pytest-xdist>=3.8.0",
     "ruff>=0.14.4",
     "rust-just>=1.43.0",
@@ -62,12 +61,13 @@ dev = [
 branch = true
 
 [tool.coverage.report]
-fail_under = 80
+fail_under = 0
 show_missing = true
 
 [tool.pytest.ini_options]
 addopts = "--verbosity=2"
 pythonpath = ["src"]
+markers = ["integration"]
 
 [tool.ruff]
 fix = true

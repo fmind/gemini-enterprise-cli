@@ -26,5 +26,6 @@ class Settings(BaseSettings):
     )
 
     # Command-Line settings
-    pager: bool = Field(True, description="Use pager to display long content on screen.")
+    use_pager: bool = Field(True, description="Use pager to display long content on screen.")
     query: str | None = Field(None, description="The user query (None for interactive mode).")
+    verbose: bool = Field(False, description="Enable verbose mode to display settings on startup.")

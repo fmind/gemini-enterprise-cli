@@ -11,6 +11,25 @@ Bring the power of Gemini Enterprise to the command line.
 
 This repository aims to build a Command Line Interface (CLI) to interact with [Google Gemini Enterprise](https://cloud.google.com/gemini-enterprise).
 
+## Project Status
+
+> [!IMPORTANT]
+> This project is a **Proof of Concept (POC)**. We are waiting for more features on the Gemini Enterprise API to push this project forward.
+
+## Disclaimer
+
+> [!WARNING]
+> This project currently **only works with a handful of data sources** such as:
+>
+> - Cloud Storage
+> - BigQuery
+>
+> It does **NOT** support OAuth-based data sources like:
+>
+> - Gmail
+> - Google Drive
+> - Google Calendar
+
 ## Installation
 
 To set up the project, ensure you have `uv` installed. Then, run the following commands:

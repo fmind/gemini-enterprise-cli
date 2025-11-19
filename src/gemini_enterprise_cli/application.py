@@ -51,4 +51,6 @@ class Application(Settings, cli_implicit_flags=True, cli_kebab_case=True):
 
     def cli_cmd(self) -> None:
         """Run CLI app with settings."""
+        if self.verbose:
+            print(self.model_dump_json(indent=2))
         CLI(settings=self).run(self.query)

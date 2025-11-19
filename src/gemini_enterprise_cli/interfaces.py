@@ -2,6 +2,8 @@
 
 # %% IMPORTS
 
+from typing import Sequence
+
 from google.cloud import discoveryengine_v1 as discoveryengine
 from prompt_toolkit import PromptSession
 from rich.console import Console
@@ -35,11 +37,11 @@ class CLI:
             or ref.structured_document_info
             or (ref.chunk_info and ref.chunk_info.document_metadata)
         )
-        title = (info and info.title) or "No Title"
-        uri = (info and info.uri) or "No URI available"
+        title = str((info and info.title) or "No Title")
+        uri = str((info and info.uri) or "No URI available")
         return title, uri
 
-    def _display_references(self, references: list[discoveryengine.Answer.Reference]):
+    def _display_references(self, references: Sequence[discoveryengine.Answer.Reference]):
         """De-duplicates and displays references in a panel."""
         if not references:
             return
@@ -105,7 +107,7 @@ class CLI:
             self.console.print(Markdown(answer.answer_text))
             self._display_references(answer.references)
 
-        if self.settings.pager and not is_interactive:
+        if self.settings.use_pager and not is_interactive:
             with self.console.pager(styles=True):
                 display_content()
         else:
